@@ -30,4 +30,4 @@ Welcome to the manual for BtoA, the unofficial Blender add-on for Arnold.
 5. Enable BtoA and start rendering!
 
 # Disclaimer
-BtoA is not endorsed or supported by Autodesk or Arnold. For bug reports, please open a new issue on the BtoA GitHub page - _do not_ open issues for support questions. We're a small team at Luna Digital, but if you have any technical questions you can either refer to this manual or email us at support@lunadigital.tv. 
+BtoA is not endorsed or supported by Autodesk or Arnold. For bug reports, please open a new issue on the BtoA GitHub page - _do not_ open issues for support questions.
