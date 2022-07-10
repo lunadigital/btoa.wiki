@@ -26,8 +26,13 @@ Welcome to the manual for BtoA, the unofficial Blender add-on for Arnold.
     ARNOLD_ROOT=/opt/Arnold-7.1.2.0-linux
     export ARNOLD_ROOT
     ```
+3. If you're on Linux, you also need to add the path to Arnold's `bin` folder to the `LD_LIBRARY_PATH` variable in `.bash_profile`.
 
-4. [Download BtoA]() as a zip file and install in Blender through `Preferences > Add-ons > Install`. Don't forget to set your Arnold root folder here if you skipped step 3 above.
+    ```
+    LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/Arnold-7.1.2.0-linux/bin
+    ```
+
+4. [Download BtoA]() as a zip file and install in Blender through `Preferences > Add-ons > Install`. Don't forget to set your Arnold root folder here if you skipped step 2 above.
 
 5. Enable BtoA and start rendering!
 
