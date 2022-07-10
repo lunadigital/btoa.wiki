@@ -15,7 +15,7 @@ Welcome to the manual for BtoA, the unofficial Blender add-on for Arnold.
 
 2. Optionally, add an environment variable called `ARNOLD_ROOT` that points to the root directory of the Arnold SDK. If this variable is set, BtoA will find your Arnold installation automatically. If not, you will be given the option to set the root folder in the add-on preferences after install.
 
-On Windows, you can add a new system environment variable to your system settings. On macOS and Linux, you need to edit or create a `.bash_profile` file in your home directory.
+    On Windows, you can add a new system environment variable to your system settings. On macOS and Linux, you need to edit or create a `.bash_profile` file in your home directory.
 
     ```
     # On macOS
